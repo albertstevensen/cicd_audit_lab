@@ -1,0 +1,10 @@
+Application: Payment API Service
+Version: 1.0.0
+Environment: Production
+
+Dependencies:
+- express 4.18.2
+- axois 1.11.0
+
+Release Notes:
+- Initial stable release
